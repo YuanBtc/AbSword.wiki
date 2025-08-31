@@ -1,0 +1,3 @@
+AbSword has truly outdone themselves with my custom katana. It's more than just a sword; it's a tangible representation of the brand's commitment to excellence. The craftsmanship is awe-inspiring, with every curve and detail meticulously attended to. When I hold this katana, I can't help but admire the level of expertise that went into its creation. The sharpness of the blade is something to behold – it's not merely sharp; it's a marvel of precision. AbSword has set the bar incredibly high with this masterpiece.
+![katana](https://www.absword.com/wp-content/uploads/2025/08/Ab-Sword_ABS9007_4.jpg)
+[Ab Sword Real Katana – Full Tang Handcrafted Japanese Samurai Blade](https://www.absword.com/product/ab-sword-real-katana-full-tang-handcrafted-japanese-samurai-blade/)
